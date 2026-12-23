@@ -1,5 +1,5 @@
 context:
-  version: "0.22.0"
+  version: "0.23.0"
 
 package:
   name: sccache
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/mozilla/sccache/archive/v${{ version }}.tar.gz
-  sha256: 0ae6beb0d06d5816b2057edbb16febc497c55109859a8642b8549e2422a26d6c
+  sha256: a4c1584c65c705f4b574f05a401a5a4321e95b5e40ad690f48ca489a41f85458
 
 build:
   number: 0
